@@ -1,0 +1,43 @@
+body{margin:0;
+padding: 0;
+background-color: rgba(248, 255, 109, 0.842);
+text-align: center;
+align-items: center;
+}
+
+
+.container{
+margin-top: 100px;   
+height: 100vh;
+margin-left: 500px;
+height: 500px;
+background-color: rgb(255, 255, 255);
+max-width: 350px;
+justify-content: space-evenly;
+
+}
+
+
+ .calculator form input{
+width: 60px;
+height: 60px;
+margin-left: 7px;
+margin-right: 7px;
+margin-top: 10px;
+justify-content: space-evenly;
+
+}
+
+form .display{display: flex;
+justify-content: flex-end;
+margin: 20px 0;}
+
+
+form .display input{text-align: right;
+flex: 1;
+font-size: 45px;}
+
+form input.equal{width:140px;}
+
+
+
